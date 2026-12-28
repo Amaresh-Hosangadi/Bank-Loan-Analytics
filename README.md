@@ -57,23 +57,13 @@ A PowerPoint presentation explaining the project overview, data preparation, ana
 5. Project Structure
 
 Bank-Loan-Analytics/
-│
-├── Excel/
-│   └── Excel Project Files
-│
-├── Power-BI/
-│   └── Power BI Project Files
-│
-├── SQL/
-│   └── SQL Query Files
-│
-├── Tableau/
-│   └── Tableau Workbook Files
-│
-├── Presentation/
-│   └── Bank Loan Analytics PPT
-│
-└── README.md
+
+ Excel
+ Power-BI
+ SQL
+ Tableau
+ Presentation
+ README.md
 
 6. Key Insights
 
