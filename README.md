@@ -58,11 +58,10 @@ A PowerPoint presentation explaining the project overview, data preparation, ana
 
 Bank-Loan-Analytics/
 
- Excel
- Power-BI
- SQL
- Tableau
- Presentation
+ Excel,
+  Power-BI, SQL, 
+ Tableau, 
+ Presentation,
  README.md
 
 6. Key Insights
